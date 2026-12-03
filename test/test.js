@@ -37,7 +37,7 @@ crud.send({
   broadcast: true/false,
   broadcastSender: true/false,
   
-  method: 'db.object.delete'
+  execute: 'db.object.delete'
   array: "module",
   object: {_id: ""},
   element: “xxxx”,
