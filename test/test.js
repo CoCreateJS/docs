@@ -1,7 +1,7 @@
 
 /**
 @value_start
-crud.send({
+CoCreate.db.execute({
     method: ''
   array: "test123",
   object: "object",
@@ -17,7 +17,7 @@ crud.send({
 
 /**
  @value_start
-crud.send({
+CoCreate.db.execute({
     method: "",
   array: "test123",
   object: "object",
@@ -31,7 +31,7 @@ crud.send({
 
 /**
  * @value_start
-crud.send({
+CoCreate.db.execute({
   namespace: '',
   room: '',
   broadcast: true/false,
