@@ -98,7 +98,14 @@ function resolvePath(data, path) {
 }
 
 async function interpolate(source, data, renderValue, renderAs) {
-    return renderValue(undefined, data, source, renderAs, undefined, undefined, undefined, {
+    // Documentation templates use Evaluate's dollar syntax. The supplied
+    // Utils bridge still resolves named data paths through its placeholder
+    // interface, so adapt only the known documentation scope roots here.
+    const compatibleSource = source.replace(
+        /\$(module|doclet|param|return|typeName|example)(?:\.[A-Za-z0-9_]+)*/g,
+        expression => `{{${expression.slice(1)}}}`
+    );
+    return renderValue(undefined, data, compatibleSource, renderAs, undefined, undefined, undefined, {
         escapeOutput: true
     });
 }
