@@ -1,6 +1,6 @@
 {
   "name": "@cocreate/docs",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "description": "Configurable documentation generator that builds API references from source annotations and renders them with selectable templates and output formats.",
   "keywords": [
     "javascript",
